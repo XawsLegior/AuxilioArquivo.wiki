@@ -1,4 +1,5 @@
-## insert into(caminho) values(linha1/linha1, linha2)
+## INSERT
+`insert into(caminho) values(linha1/linha1, linha2)`
 * caminho - Caminho completo de onde está o arquivo, ignorando a pasta path.
 * linha1/linha1 - valores a serem inseridos na primeira linha, / é o separador. No arquivo é salvo valor/valor<br>
 * Não mude a barra ou o programa para de funcionar, caso deseje realmente mudar esse valor altere também em comandos e tratamento, dentro de funcoes!
@@ -7,7 +8,18 @@
 
 • Path: Database<br>
 • Pasta: Servidor/Config
-
+• Arquivo: exemplo.ini
 
 • Vamos inserir o valor xaws na linha 1 e na linha 2 inserir Swax/123<br>
--- insert into(Servidor/Config) values(xaws, swax/123)
+-- insert into(Servidor/Config/exemplo) values(xaws, swax/123)
+
+
+## SELECT
+`select posição from caminho where posição=valor`
+
+• Vamos pegar o valor xaws independente de onde esteja no arquivo<br>
+-- select 1 from Servidor/Config/exemplo where 1=xaws
+
+• Vamos pegar o valor 123 da linha que começar com Swax<br>
+-- select 2 from Servidor/Config/exemplo where 1=Swax
+
