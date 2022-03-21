@@ -23,3 +23,9 @@
 • Vamos pegar o valor 123 da linha que começar com Swax<br>
 -- select 2 from Servidor/Config/exemplo where 1=Swax
 
+
+## UPDATE
+`update posição from caminho/arquivo='novo valor' where posição=valor`
+
+• Vamos atualizar o nome xaws para legior <br>
+-- update 1 from Servidor/Config/exemplo='legior' where 1=xaws
