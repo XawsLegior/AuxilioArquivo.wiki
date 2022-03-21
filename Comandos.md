@@ -27,5 +27,8 @@
 ## UPDATE
 `update posição from caminho/arquivo='novo valor' where posição=valor`
 
-• Vamos atualizar o nome xaws para legior <br>
+• Vamos mudar o nome xaws para legior <br>
 -- update 1 from Servidor/Config/exemplo='legior' where 1=xaws
+
+• Vamos mudar todos os valores da linha para desativado onde começar com o nome xaws <br>
+-- update * from Servidor/Config/exemplo='desativado' where 1=xaws
